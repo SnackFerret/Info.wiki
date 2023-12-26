@@ -2,11 +2,11 @@
 
 SnackFerret Studio’s logo and other branded elements may not be used in any manner that isn’t expressly authorized in writing by SnackFerret Studio.
 
-# Our Logo
+# Our Logos
 
 
 
-# Using Our Logo
+# Using Our Logos
 
 
 
