@@ -2,10 +2,18 @@ SnackFerret Studio’s logo and other branded elements may not be used in any ma
 
 # Our Logo
 
+
+
 # Using Our Logo
+
+
 
 # Use the Right Size
 
+
+
 # Use the Right Colour
+
+
 
 # Keep It Legible
